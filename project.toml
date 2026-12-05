@@ -51,7 +51,7 @@ allow_diff = ["InsertGT3_Sorted", "ins_poly_trans8", "InsertGT3_ZBuffered", "Adj
 
 [remote]
 host = "desktop"  # the Windows desktop, for rpermute.py
-root = "C:/Users/mkurc/@/tr02-agent"
+root = "C:/Users/laura/@/tr02-agent"
 python = '"%USERPROFILE%\AppData\Local\Programs\Python\Python312\python.exe"'
 
 [reference]
